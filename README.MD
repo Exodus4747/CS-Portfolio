@@ -36,3 +36,32 @@ Mostly it means making your work visible and asking the questions you are tempte
 The clearest lesson I took from this course came from a mistake. One story said ten destinations and the wireframe showed five, and that difference was never settled in writing. I noticed it as the tester and did nothing about it. When I reached the developer role, I picked five on my own so I could keep moving. Content decisions were the Product Owner's to make, not mine. The right move was to raise it the moment I saw it, and a one-line comment on the story would have closed it. A decision that lives in one person's head is a decision the next person has to make again, usually differently.
 
 So a good team member writes things down where the team can see them, asks specific closed questions of named people instead of broad ones to everyone, and respects the boundaries of the roles. Those boundaries are not bureaucracy. The Product Owner decides what matters, the developer decides how to build it, and the tester decides whether it is actually done. When I kept those separate the work got better, and when I blurred them it got worse.
+---
+
+## CS 210 — Airgead Banking Investment Tool
+
+**Project files:** [AirgeadBanking](AirgeadBanking/README.md)
+
+### Project summary
+
+I built a C++ investment calculator that asks for an initial investment, monthly deposit, annual interest rate, and number of years. It produces yearly reports showing the ending balance and interest earned, both with and without monthly deposits. The user can enter another scenario without restarting the program.
+
+### What I did particularly well
+
+I organized the program using classes and constructors, with BankingApp handling user interaction and InvestmentCalculator handling the calculations and reports. I also provided the pseudocode to plan the program's separate functions. The input handling rejects invalid values, and the instructor's feedback confirmed that the interface was intuitive, the balance and interest calculations were correct, and the program followed maintainable programming practices.
+
+### What I could enhance
+
+I could add automated tests for boundary cases and known sample calculations, and separate report formatting further from the calculation logic so each part is easier to test. Because binary floating-point values can have small rounding differences, I would also review how money values are represented and rounded if the application were expanded for real financial use. These changes would improve confidence in the results and make future changes easier to maintain.
+
+### Most challenging part and how I worked through it
+
+One challenging part was getting the monthly compounding sequence right, especially when a deposit is added each month. I broke the calculation into nested year and month loops and followed the pseudocode: add the monthly deposit, calculate that month's interest, update the balance, and add the interest to the year's total. Splitting the program into the BankingApp and InvestmentCalculator classes also helped keep input and display work separate from the financial calculations. I used the course's instant-feedback tool and the instructor's feedback to check that the pieces met the project requirements.
+
+### Transferable skills
+
+This project strengthened my skills with C++ classes, constructors, methods, loops, conditionals, input validation, exceptions, streams, formatted output, and breaking a larger task into smaller functions. Planning with pseudocode and checking calculations against requirements are useful in other programming courses and projects as well.
+
+### Maintainability, readability, and adaptability
+
+I used descriptive class and method names, comments, constants for repeated calculation values, and separate responsibilities for the interface and calculations. The program's input and output streams are passed into BankingApp, which keeps the interaction logic easier to reuse and review. This structure made the code readable and gives me a clear place to extend the calculations or change the reports later.
