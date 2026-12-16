@@ -1,9 +1,7 @@
 # CS 250 — Software Development Lifecycle
 
-**Bana El Schad Desrosiers**
+**Bana El Schad Desrosiers**  
 Southern New Hampshire University
-
-
 
 `CS 250 Final Project - Sprint Review and Retrospective.docx`
 
@@ -36,11 +34,12 @@ Mostly it means making your work visible and asking the questions you are tempte
 The clearest lesson I took from this course came from a mistake. One story said ten destinations and the wireframe showed five, and that difference was never settled in writing. I noticed it as the tester and did nothing about it. When I reached the developer role, I picked five on my own so I could keep moving. Content decisions were the Product Owner's to make, not mine. The right move was to raise it the moment I saw it, and a one-line comment on the story would have closed it. A decision that lives in one person's head is a decision the next person has to make again, usually differently.
 
 So a good team member writes things down where the team can see them, asks specific closed questions of named people instead of broad ones to everyone, and respects the boundaries of the roles. Those boundaries are not bureaucracy. The Product Owner decides what matters, the developer decides how to build it, and the tester decides whether it is actually done. When I kept those separate the work got better, and when I blurred them it got worse.
+
 ---
 
 ## CS 210 — Airgead Banking Investment Tool
 
-**Project files:** [AirgeadBanking](AirgeadBanking/README.md)
+**Project files:** [CS 210 - Programming Languages](CS%20210%20-%20Programming%20Languages/README.md)
 
 ### Project summary
 
@@ -48,7 +47,7 @@ I built a C++ investment calculator that asks for an initial investment, monthly
 
 ### What I did particularly well
 
-I organized the program using classes and constructors, with BankingApp handling user interaction and InvestmentCalculator handling the calculations and reports. I also provided the pseudocode to plan the program's separate functions. The input handling rejects invalid values, and the instructor's feedback confirmed that the interface was intuitive, the balance and interest calculations were correct, and the program followed maintainable programming practices.
+I organized the program using classes and constructors, with `BankingApp` handling user interaction and `InvestmentCalculator` handling the calculations and reports. I also provided the pseudocode to plan the program's separate functions. The input handling rejects invalid values, and the instructor's feedback confirmed that the interface was intuitive, the balance and interest calculations were correct, and the program followed maintainable programming practices.
 
 ### What I could enhance
 
@@ -56,7 +55,7 @@ I could add automated tests for boundary cases and known sample calculations, an
 
 ### Most challenging part and how I worked through it
 
-One challenging part was getting the monthly compounding sequence right, especially when a deposit is added each month. I broke the calculation into nested year and month loops and followed the pseudocode: add the monthly deposit, calculate that month's interest, update the balance, and add the interest to the year's total. Splitting the program into the BankingApp and InvestmentCalculator classes also helped keep input and display work separate from the financial calculations. I used the course's instant-feedback tool and the instructor's feedback to check that the pieces met the project requirements.
+One challenging part was getting the monthly compounding sequence right, especially when a deposit is added each month. I broke the calculation into nested year and month loops and followed the pseudocode: add the monthly deposit, calculate that month's interest, update the balance, and add the interest to the year's total. Splitting the program into the `BankingApp` and `InvestmentCalculator` classes also helped keep input and display work separate from the financial calculations. I used the course's instant-feedback tool and the instructor's feedback to check that the pieces met the project requirements.
 
 ### Transferable skills
 
@@ -64,4 +63,4 @@ This project strengthened my skills with C++ classes, constructors, methods, loo
 
 ### Maintainability, readability, and adaptability
 
-I used descriptive class and method names, comments, constants for repeated calculation values, and separate responsibilities for the interface and calculations. The program's input and output streams are passed into BankingApp, which keeps the interaction logic easier to reuse and review. This structure made the code readable and gives me a clear place to extend the calculations or change the reports later.
+I used descriptive class and method names, comments, constants for repeated calculation values, and separate responsibilities for the interface and calculations. The program's input and output streams are passed into `BankingApp`, which keeps the interaction logic easier to reuse and review. This structure made the code readable and gives me a clear place to extend the calculations or change the reports later.
