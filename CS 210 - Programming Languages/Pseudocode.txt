@@ -1,0 +1,35 @@
+Airgead Banking Investment Tool - Pseudocode
+
+Start the banking application.
+Display the investment input screen.
+Read the initial investment amount.
+Reject input that is not a positive finite number.
+Read the monthly deposit amount.
+Reject input that is not a nonnegative finite number.
+Read the annual interest rate as a percentage.
+Reject input that is not a nonnegative finite number.
+Read the number of years.
+Reject input that is not a whole number from 1 through 1000.
+Wait for the user to press Enter.
+Display the report heading without monthly deposits.
+Set the balance to the initial investment amount.
+Set the monthly rate to the annual percentage divided by 100 and 12.
+For each year from 1 through the requested number of years:
+    Set the year's earned interest to zero.
+    For each of 12 months:
+        Calculate the month's interest on the current balance.
+        Add the interest to the balance and year's earned interest.
+    Display the year, ending balance, and year's earned interest.
+Display the report heading with monthly deposits.
+Set the balance to the initial investment amount.
+For each year from 1 through the requested number of years:
+    Set the year's earned interest to zero.
+    For each of 12 months:
+        Add the monthly deposit to the opening balance.
+        Calculate interest on the opening balance plus the deposit.
+        Add the interest to the balance and year's earned interest.
+    Display the year, ending balance, and year's earned interest.
+Ask whether the user wants another scenario.
+Repeat the input and reports when the user answers yes.
+Display a closing message when the user answers no.
+End the application.
