@@ -64,3 +64,37 @@ This project strengthened my skills with C++ classes, constructors, methods, loo
 ### Maintainability, readability, and adaptability
 
 I used descriptive class and method names, comments, constants for repeated calculation values, and separate responsibilities for the interface and calculations. The program's input and output streams are passed into `BankingApp`, which keeps the interaction logic easier to reuse and review. This structure made the code readable and gives me a clear place to extend the calculations or change the reports later.
+
+---
+
+## CS 305 — Software Security
+
+**Portfolio artifact:** [Practices for Secure Software Report](CS%20305%20-%20Software%20Security/CS%20305%20Project%20Two%20Practices%20for%20Secure%20Software%20Report.docx)
+
+### Client and security requirements
+
+Artemis Financial is a financial services company that handles customers’ savings, retirement, investment, and insurance information. The application needed stronger protection for data moving between clients, the REST API, and the database, as well as more reliable controls against vulnerabilities in its code and third-party libraries. Protecting confidentiality, preventing tampering, and maintaining availability are essential to customer trust and the company’s ability to meet its obligations.
+
+### What I did well and why secure coding matters
+
+I reviewed the application manually and used OWASP Dependency-Check to identify security weaknesses, then documented practical mitigation steps. In Project Two, I added a SHA-256 checksum route, configured HTTPS, improved error handling, and ran another dependency scan after refactoring. Secure coding helps prevent customer data exposure, service disruption, financial loss, and damage to the company’s reputation. It also helps the organization meet its legal and industry responsibilities.
+
+### Challenging and helpful parts
+
+Interpreting the dependency scan was challenging because it reported many findings in libraries inherited from the older Spring Boot version, including some that needed to be checked for applicability. Reviewing the report alongside the dependency tree helped me separate confirmed issues from likely false positives and prioritize upgrades. The scan was useful because it gave me a repeatable way to check whether changes introduced additional vulnerable dependencies.
+
+### Security layers and future assessment
+
+I added layers by using HTTPS for client-server communication, SHA-256 to help verify data integrity, environment variables for sensitive configuration, restricted input in the checksum route, and safer error responses that avoid exposing stack traces. I also used dependency scanning and manual review. In future projects, I would combine these practices with regular updates, code review, automated tests, and tools such as static analysis and web application scanning. I would verify findings against trusted advisories before deciding on a mitigation.
+
+### Functional and security checks
+
+I tested the changes as I worked through them, checked that the checksum route produced a SHA-256 value, and confirmed the HTTPS configuration and error-handling changes. I then reran Dependency-Check on the refactored project and reviewed its findings. The report notes that the remaining vulnerabilities were associated with older dependencies inherited from Spring Boot, rather than new libraries added for the changes. I would continue testing both expected behavior and failure cases after future changes.
+
+### Resources and practices
+
+I used Java’s built-in cryptography APIs, including `MessageDigest`, the application’s Spring configuration, Eclipse, OWASP Dependency-Check, the National Vulnerability Database, NIST guidance, and OWASP resources. Using established libraries, keeping secrets out of source files, documenting false-positive decisions, and rescanning after code changes are practices I can apply to future projects.
+
+### Work I could show employers
+
+I could show the Practices for Secure Software Report, the related Java application, the vulnerability findings and mitigation plan, and the SHA-256 and HTTPS changes. Together, these demonstrate that I can review software for risks, apply security controls, test changes, and explain the reasoning behind my decisions.
