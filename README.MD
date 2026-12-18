@@ -98,3 +98,32 @@ I used Java’s built-in cryptography APIs, including `MessageDigest`, the appli
 ### Work I could show employers
 
 I could show the Practices for Secure Software Report, the related Java application, the vulnerability findings and mitigation plan, and the SHA-256 and HTTPS changes. Together, these demonstrate that I can review software for risks, apply security controls, test changes, and explain the reasoning behind my decisions.
+
+
+
+
+## CS 255 — System Analysis and Design
+
+**Portfolio artifacts:**
+- [DriverPass Business Requirements Document](CS%20255%20-%20System%20Analysis%20and%20Design/DriverPass%20Business%20Requirements%20Document.docx) (Project One)
+- [DriverPass System Design Document](CS%20255%20-%20System%20Analysis%20and%20Design/DriverPass%20System%20Design%20Document.docx) (Project Two)
+
+### The DriverPass project
+
+The client was DriverPass, a small driving school run by Liam, the owner, with Ian handling the technology. Liam saw that a lot of new drivers fail the DMV test because they only memorize practice questions. He wanted one website where students could take online classes and practice tests, buy a training package, and book two-hour driving lessons with an instructor and one of the school's ten cars. The front desk had to be able to book for people who call in, Liam wanted to see who made or changed each booking, and Ian wanted everything hosted in the cloud so he would not have to look after servers. In Project One I turned the interview with Liam and Ian into a business requirements document. In Project Two I designed the system with UML diagrams and wrote the technical requirements.
+
+### What I did particularly well
+
+I think I did a good job of keeping the client in the center of both documents. Every requirement in the business requirements document goes back to something Liam or Ian actually said in the interview, like turning packages off without calling a developer, or locking out a former employee right away. In the design document, the diagrams line up with each other. The Book Lesson task shows up in the use case diagram, gets walked through step by step in the activity diagram, and then gets broken down into messages in the sequence diagram. The class diagram also has an activity log class, which is how the system answers Liam's question of "who did what and when."
+
+### What I would revise
+
+I would revise the activity diagrams. I built them in Lucidchart with its diagram-as-code tool, which was fast, but the automatic layout made them very tall and narrow. On a presentation slide the text gets small. If I did it again, I would lay them out by hand with swimlanes for the student, the front desk, and the system, so it is clear who does each step. I would also give the class diagram separate classes for the owner, IT officer, and secretary instead of only a role field, so each role's permissions are easier to see.
+
+### Understanding the user's needs
+
+I started by reading the interview carefully and pulling out every need, then sorting them into what the system has to do (functional) and how well it has to do it (nonfunctional). I wrote them in plain language that Liam could read and agree with, and I tried to make them testable, like pages loading in about three seconds or an account locking after five wrong passwords. Then I made sure each one showed up somewhere in the design, either as a use case, a step in an activity diagram, or a field in the class diagram. Thinking about the user matters because a system can work perfectly and still fail if it does not solve the problem the client actually has. Users also notice small things, like having to call the office to reset a password, and those small things decide whether people use the system or work around it.
+
+### How I approach designing software
+
+I like to understand the problem fully before drawing anything. My process from this course is: gather requirements from the people who will use the system, write them down in plain words, check them back with the client, then model the system from different angles. The use case diagram shows who does what, the activity and sequence diagrams show how it happens, and the class diagram shows what data has to be stored. A Gantt chart helped me plan the work and see which tasks depend on each other. In the future I want to keep using UML and a tool like Lucidchart, but I would also add user stories with clear acceptance criteria from my Agile course, build quick mockups or prototypes so the client can react to something real early, and keep a traceability list that links every requirement to the part of the design that covers it.
